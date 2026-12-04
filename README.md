@@ -305,9 +305,15 @@ If a file is missing in your personal copy, get it from the matching version fol
 
 ---
 
-## License
+## License and attribution
 
-This repository is licensed under [LICENSE](LICENSE).
+This course is open source under the [MIT License](LICENSE). You are free to use, copy, and adapt this code in your own projects and at work, as long as you keep the copyright and license notice.
+
+**Express Reliability Platform Course** by **Transformed 2 Succeed (T2S)**, taught by **Emmanuel Naweji**, Ph.D. Researcher in applied Agentic AI and Robotics for highly regulated environments.
+
+If this course helped you, a credit like this in your project's README is appreciated:
+
+> Based on the Express Reliability Platform Course by Transformed 2 Succeed (T2S), taught by Emmanuel Naweji.
 
 ---
 
